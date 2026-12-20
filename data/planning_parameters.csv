@@ -1,0 +1,9 @@
+Crop,Price_Rs_per_Quintal,Cost_Rs_per_Quintal,Water_Requirement_mm,Crop_Group
+Rice,2369,1579,1500,Cereal
+Maize,2400,1508,600,Cereal
+Wheat,2585,1239,550,Cereal
+Soyabean,4892,3261,450,Legume
+Bajra,2775,1703,400,Cereal
+Jowar,3699,2466,550,Cereal
+Ragi,4886,3257,450,Cereal
+Sugarcane,365,182,2000,Commercial
